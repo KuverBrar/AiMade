@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AiMade – Turn dull photos into posts people stop for</title>
+<meta name="description" content="Upload a photo and let AI edit it into a scroll-stopping, postable image.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <nav class="container">
+    <a href="#" class="logo">Ai<span class="grad-text">Made</span></a>
+    <div class="nav-links">
+      <a href="#how">How it works</a>
+      <a href="#features">Features</a>
+      <a href="#results">Results</a>
+      <a href="#try" class="btn btn-primary btn-sm">Try it free</a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <!-- HERO + UPLOAD -->
+  <div class="hero" id="try">
+    <div class="container">
+      <span class="badge">✨ AI photo editor for creators</span>
+      <h1>Turn dull photos into posts people <span class="grad-text">stop scrolling for</span></h1>
+      <p class="sub">Upload any picture. Our AI edits it into a bold, engaging, ready-to-post image in seconds.</p>
+
+      <div class="upload" id="dropzone">
+        <img id="preview" alt="Your uploaded photo preview">
+        <div id="prompt">
+          <div class="upload-icon">📸</div>
+          <strong>Drag &amp; drop your photo here</strong>
+          <p>JPG, PNG or WEBP · up to 10 MB</p>
+        </div>
+        <div class="upload-actions">
+          <button class="btn btn-primary" id="chooseBtn" type="button">Choose photo</button>
+          <button class="btn btn-ghost" id="editBtn" type="button" style="display:none">Edit with AI ✨</button>
+        </div>
+        <input type="file" id="file" accept="image/*">
+        <div id="status" role="status"></div>
+      </div>
+      <p class="hint">No sign-up needed to try. Your photos stay private.</p>
+    </div>
+  </div>
+
+  <!-- HOW IT WORKS -->
+  <section id="how">
+    <div class="container">
+      <h2 class="section-title">Three steps. Zero editing skills.</h2>
+      <p class="section-sub">Skip the hours in editing apps and get a post that's ready to go live.</p>
+      <div class="grid">
+        <div class="card"><div class="num">1</div><h3>Upload your photo</h3><p>Drop in any picture: selfies, product shots, travel, lifestyle.</p></div>
+        <div class="card"><div class="num">2</div><h3>AI does the editing</h3><p>Lighting, color, background and style are enhanced automatically.</p></div>
+        <div class="card"><div class="num">3</div><h3>Download &amp; post</h3><p>Get a polished image sized for Instagram, Reels covers and more.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features">
+    <div class="container">
+      <h2 class="section-title">Built to boost engagement</h2>
+      <p class="section-sub">Everything you need to make ordinary photos feel premium.</p>
+      <div class="grid">
+        <div class="card"><div class="ico">🎨</div><h3>Smart color &amp; lighting</h3><p>Fix flat, dark or washed-out shots in one click.</p></div>
+        <div class="card"><div class="ico">🪄</div><h3>Background magic</h3><p>Remove, blur or replace backgrounds that distract.</p></div>
+        <div class="card"><div class="ico">🔥</div><h3>Viral-ready styles</h3><p>Pick a look: cinematic, clean, vibrant, moody and more.</p></div>
+        <div class="card"><div class="ico">⚡</div><h3>Seconds, not hours</h3><p>Edit a whole week of content in a single sitting.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BEFORE / AFTER -->
+  <section id="results">
+    <div class="container">
+      <h2 class="section-title">See the difference</h2>
+      <p class="section-sub">Replace these placeholders with your real before/after examples.</p>
+      <div class="compare">
+        <div class="shot before"><span>Before</span></div>
+        <div class="shot after"><span>After</span></div>
+      </div>
+      <p class="note">Tip: swap the gradient boxes for &lt;img&gt; tags with your own images.</p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="padding-top:0">
+    <div class="container">
+      <div class="cta">
+        <h2>Ready to make your next post count?</h2>
+        <p>Upload your first photo and see what AI can do.</p>
+        <a href="#try" class="btn btn-primary">Upload a photo</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">© 2026 AiMade. All rights reserved.</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
